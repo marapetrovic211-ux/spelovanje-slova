@@ -22,6 +22,7 @@ async function prikaziSlike(slovo) {
     const reci = await odgovor.json();
 
     document.getElementById("naslov").textContent = `Reči na slovo ${slovo}`;
+    document.getElementById("broj-reci").textContent = `Ovo slovo ima ${reci.length} reči`;
     const tabela = document.getElementById("slike");
     tabela.innerHTML = "";
     const red = tabela.insertRow();

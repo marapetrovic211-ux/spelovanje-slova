@@ -11,7 +11,7 @@ function izgovori(tekst) {
     poruka.lang = "en-US";
     const glas = speechSynthesis.getVoices().find(g => g.lang.startsWith("en"));
     if (glas) poruka.voice = glas;
-    poruka.rate = 0.8;
+    poruka.rate = Number(document.getElementById("brzina").value); // brzina sa klizača
     speechSynthesis.speak(poruka);
 }
 

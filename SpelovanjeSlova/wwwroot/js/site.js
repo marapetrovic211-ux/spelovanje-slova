@@ -5,16 +5,6 @@ const tabelaSlova = document.getElementById("slova");
 // Server je u atribut data-izgovor upisao rečnik slovo -> izgovor (JSON)
 const IZGOVOR = JSON.parse(tabelaSlova.dataset.izgovor);
 
-function izgovori(tekst) {
-    speechSynthesis.cancel(); // prekida prethodni izgovor
-    const poruka = new SpeechSynthesisUtterance(tekst);
-    poruka.lang = "en-US";
-    const glas = speechSynthesis.getVoices().find(g => g.lang.startsWith("en"));
-    if (glas) poruka.voice = glas;
-    poruka.rate = Number(document.getElementById("brzina").value); // brzina sa klizača
-    speechSynthesis.speak(poruka);
-}
-
 async function prikaziSlike(slovo) {
     // Zahtev ide Razor stranici: metoda OnGetReci u Index.cshtml.cs
     const odgovor = await fetch(`?handler=Reci&slovo=${slovo}`);
@@ -32,7 +22,10 @@ async function prikaziSlike(slovo) {
         const slika = document.createElement("img");
         slika.src = rec.slika;
         slika.alt = rec.naziv;
-        celija.append(slika, rec.naziv);
+        const prevod = document.createElement("div");
+        prevod.className = "prevod";
+        prevod.textContent = rec.prevod;
+        celija.append(slika, rec.naziv, prevod);
         // klik na sliku: reč, pa spelovanje slovo po slovo
         celija.addEventListener("click", () => {
             const slovaReci = [...rec.naziv.toUpperCase()]

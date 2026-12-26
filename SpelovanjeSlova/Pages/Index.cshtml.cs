@@ -13,7 +13,7 @@ public class IndexModel : PageModel
     public IReadOnlyList<char> Slova { get; } = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".ToList();
 
     // Kako se engleska slova izgovaraju (pregledač ovo čita kao tekst)
-    private static readonly Dictionary<string, string> Izgovor = new()
+    public static readonly Dictionary<string, string> Izgovor = new()
     {
         ["A"] = "ay",  ["B"] = "bee", ["C"] = "see", ["D"] = "dee", ["E"] = "ee",
         ["F"] = "eff", ["G"] = "gee", ["H"] = "aitch", ["I"] = "eye", ["J"] = "jay",

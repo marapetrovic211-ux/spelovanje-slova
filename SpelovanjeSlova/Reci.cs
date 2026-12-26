@@ -15,6 +15,7 @@ public static class Reci
             new("Ant", "/images/ant.svg"),
             new("Airplane", "/images/airplane.svg"),
             new("Alligator", "/images/alligator.svg"),
+            new("Avocado", "/images/avocado.svg"),
         ],
         ['B'] =
         [

@@ -5,7 +5,7 @@ body {
     padding: 24px;
     font-family: "Segoe UI", Arial, sans-serif;
     text-align: center;
-    background: #f1f6ff;
+    background: #f8f1ff;
     color: #1d2b4f;
 }
 h1 { margin: 0; font-size: 40px; }
@@ -21,18 +21,18 @@ table { margin: 16px auto; border-spacing: 10px; }
 #slova button {
     width: 80px;
     height: 70px;
-    font-size: 34px;
+    font-size: 38px;
     font-weight: bold;
-    border: 3px solid #3a6df0;
+    border: 3px solid #7b2cbf;
     border-radius: 14px;
     background: white;
-    color: #3a6df0;
+    color: #7b2cbf;
     transition: transform .15s, background .15s;
 }
 #slova button:hover,
 #slova button:focus-visible {
     transform: scale(1.15);
-    background: #3a6df0;
+    background: #7b2cbf;
     color: white;
 }
 #slova button.izabrano { background: #ffb703; color: #1d2b4f; }

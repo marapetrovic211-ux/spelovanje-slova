@@ -32,7 +32,10 @@ async function prikaziSlike(slovo) {
         const slika = document.createElement("img");
         slika.src = rec.slika;
         slika.alt = rec.naziv;
-        celija.append(slika, rec.naziv);
+        const prevod = document.createElement("div");
+        prevod.className = "prevod";
+        prevod.textContent = rec.prevod;
+        celija.append(slika, rec.naziv, prevod);
         // klik na sliku: reč, pa spelovanje slovo po slovo
         celija.addEventListener("click", () => {
             const slovaReci = [...rec.naziv.toUpperCase()]

@@ -1,8 +1,8 @@
 ﻿// SPDX-License-Identifier: GPL-3.0-or-later
 namespace SpelovanjeSlova;
 
-// Jedna reč: naziv i putanja do slike
-public record Rec(string Naziv, string Slika);
+// Jedna reč: naziv, putanja do slike i prevod na srpski
+public record Rec(string Naziv, string Slika, string Prevod);
 
 public static class Reci
 {
@@ -11,182 +11,182 @@ public static class Reci
     {
         ['A'] =
         [
-            new("Apple", "/images/apple.svg"),
-            new("Ant", "/images/ant.svg"),
-            new("Airplane", "/images/airplane.svg"),
-            new("Alligator", "/images/alligator.svg"),
-            new("Avocado", "/images/avocado.svg"),
+            new("Apple", "/images/apple.svg", "Jabuka"),
+            new("Ant", "/images/ant.svg", "Mrav"),
+            new("Airplane", "/images/airplane.svg", "Avion"),
+            new("Alligator", "/images/alligator.svg", "Aligator"),
+            new("Avocado", "/images/avocado.svg", "Avokado"),
         ],
         ['B'] =
         [
-            new("Ball", "/images/ball.svg"),
-            new("Banana", "/images/banana.svg"),
-            new("Bear", "/images/bear.svg"),
-            new("Book", "/images/book.svg"),
+            new("Ball", "/images/ball.svg", "Lopta"),
+            new("Banana", "/images/banana.svg", "Banana"),
+            new("Bear", "/images/bear.svg", "Medved"),
+            new("Book", "/images/book.svg", "Knjiga"),
         ],
         ['C'] =
         [
-            new("Cat", "/images/cat.svg"),
-            new("Car", "/images/car.svg"),
-            new("Cake", "/images/cake.svg"),
-            new("Cow", "/images/cow.svg"),
+            new("Cat", "/images/cat.svg", "Mačka"),
+            new("Car", "/images/car.svg", "Auto"),
+            new("Cake", "/images/cake.svg", "Torta"),
+            new("Cow", "/images/cow.svg", "Krava"),
         ],
         ['D'] =
         [
-            new("Dog", "/images/dog.svg"),
-            new("Duck", "/images/duck.svg"),
-            new("Door", "/images/door.svg"),
-            new("Drum", "/images/drum.svg"),
+            new("Dog", "/images/dog.svg", "Pas"),
+            new("Duck", "/images/duck.svg", "Patka"),
+            new("Door", "/images/door.svg", "Vrata"),
+            new("Drum", "/images/drum.svg", "Bubanj"),
         ],
         ['E'] =
         [
-            new("Elephant", "/images/elephant.svg"),
-            new("Egg", "/images/egg.svg"),
-            new("Eagle", "/images/eagle.svg"),
-            new("Ear", "/images/ear.svg"),
+            new("Elephant", "/images/elephant.svg", "Slon"),
+            new("Egg", "/images/egg.svg", "Jaje"),
+            new("Eagle", "/images/eagle.svg", "Orao"),
+            new("Ear", "/images/ear.svg", "Uvo"),
         ],
         ['F'] =
         [
-            new("Fish", "/images/fish.svg"),
-            new("Frog", "/images/frog.svg"),
-            new("Flower", "/images/flower.svg"),
-            new("Fox", "/images/fox.svg"),
+            new("Fish", "/images/fish.svg", "Riba"),
+            new("Frog", "/images/frog.svg", "Žaba"),
+            new("Flower", "/images/flower.svg", "Cvet"),
+            new("Fox", "/images/fox.svg", "Lisica"),
         ],
         ['G'] =
         [
-            new("Giraffe", "/images/giraffe.svg"),
-            new("Grapes", "/images/grapes.svg"),
-            new("Guitar", "/images/guitar.svg"),
-            new("Gift", "/images/gift.svg"),
+            new("Giraffe", "/images/giraffe.svg", "Žirafa"),
+            new("Grapes", "/images/grapes.svg", "Grožđe"),
+            new("Guitar", "/images/guitar.svg", "Gitara"),
+            new("Gift", "/images/gift.svg", "Poklon"),
         ],
         ['H'] =
         [
-            new("House", "/images/house.svg"),
-            new("Horse", "/images/horse.svg"),
-            new("Hat", "/images/hat.svg"),
-            new("Heart", "/images/heart.svg"),
+            new("House", "/images/house.svg", "Kuća"),
+            new("Horse", "/images/horse.svg", "Konj"),
+            new("Hat", "/images/hat.svg", "Šešir"),
+            new("Heart", "/images/heart.svg", "Srce"),
         ],
         ['I'] =
         [
-            new("Ice", "/images/ice.svg"),
-            new("Island", "/images/island.svg"),
-            new("Insect", "/images/insect.svg"),
-            new("Ivy", "/images/ivy.svg"),
+            new("Ice", "/images/ice.svg", "Led"),
+            new("Island", "/images/island.svg", "Ostrvo"),
+            new("Insect", "/images/insect.svg", "Insekt"),
+            new("Ivy", "/images/ivy.svg", "Bršljan"),
         ],
         ['J'] =
         [
-            new("Juice", "/images/juice.svg"),
-            new("Jeans", "/images/jeans.svg"),
-            new("Jellyfish", "/images/jellyfish.svg"),
-            new("Jar", "/images/jar.svg"),
+            new("Juice", "/images/juice.svg", "Sok"),
+            new("Jeans", "/images/jeans.svg", "Farmerke"),
+            new("Jellyfish", "/images/jellyfish.svg", "Meduza"),
+            new("Jar", "/images/jar.svg", "Tegla"),
         ],
         ['K'] =
         [
-            new("Key", "/images/key.svg"),
-            new("Kite", "/images/kite.svg"),
-            new("Koala", "/images/koala.svg"),
-            new("Kangaroo", "/images/kangaroo.svg"),
+            new("Key", "/images/key.svg", "Ključ"),
+            new("Kite", "/images/kite.svg", "Zmaj"),
+            new("Koala", "/images/koala.svg", "Koala"),
+            new("Kangaroo", "/images/kangaroo.svg", "Kengur"),
         ],
         ['L'] =
         [
-            new("Lion", "/images/lion.svg"),
-            new("Lemon", "/images/lemon.svg"),
-            new("Leaf", "/images/leaf.svg"),
-            new("Lamp", "/images/lamp.svg"),
+            new("Lion", "/images/lion.svg", "Lav"),
+            new("Lemon", "/images/lemon.svg", "Limun"),
+            new("Leaf", "/images/leaf.svg", "List"),
+            new("Lamp", "/images/lamp.svg", "Lampa"),
         ],
         ['M'] =
         [
-            new("Monkey", "/images/monkey.svg"),
-            new("Moon", "/images/moon.svg"),
-            new("Mouse", "/images/mouse.svg"),
-            new("Mushroom", "/images/mushroom.svg"),
+            new("Monkey", "/images/monkey.svg", "Majmun"),
+            new("Moon", "/images/moon.svg", "Mesec"),
+            new("Mouse", "/images/mouse.svg", "Miš"),
+            new("Mushroom", "/images/mushroom.svg", "Pečurka"),
         ],
         ['N'] =
         [
-            new("Nose", "/images/nose.svg"),
-            new("Nest", "/images/nest.svg"),
-            new("Notebook", "/images/notebook.svg"),
-            new("Nut", "/images/nut.svg"),
+            new("Nose", "/images/nose.svg", "Nos"),
+            new("Nest", "/images/nest.svg", "Gnezdo"),
+            new("Notebook", "/images/notebook.svg", "Sveska"),
+            new("Nut", "/images/nut.svg", "Orah"),
         ],
         ['O'] =
         [
-            new("Orange", "/images/orange.svg"),
-            new("Owl", "/images/owl.svg"),
-            new("Octopus", "/images/octopus.svg"),
-            new("Onion", "/images/onion.svg"),
+            new("Orange", "/images/orange.svg", "Pomorandža"),
+            new("Owl", "/images/owl.svg", "Sova"),
+            new("Octopus", "/images/octopus.svg", "Hobotnica"),
+            new("Onion", "/images/onion.svg", "Luk"),
         ],
         ['P'] =
         [
-            new("Penguin", "/images/penguin.svg"),
-            new("Pig", "/images/pig.svg"),
-            new("Pizza", "/images/pizza.svg"),
-            new("Pencil", "/images/pencil.svg"),
+            new("Penguin", "/images/penguin.svg", "Pingvin"),
+            new("Pig", "/images/pig.svg", "Svinja"),
+            new("Pizza", "/images/pizza.svg", "Pica"),
+            new("Pencil", "/images/pencil.svg", "Olovka"),
         ],
         ['Q'] =
         [
-            new("Queen", "/images/queen.svg"),
-            new("Question", "/images/question.svg"),
-            new("Quiet", "/images/quiet.svg"),
-            new("Quarter", "/images/quarter.svg"),
+            new("Queen", "/images/queen.svg", "Kraljica"),
+            new("Question", "/images/question.svg", "Pitanje"),
+            new("Quiet", "/images/quiet.svg", "Tiho"),
+            new("Quarter", "/images/quarter.svg", "Novčić"),
         ],
         ['R'] =
         [
-            new("Rabbit", "/images/rabbit.svg"),
-            new("Rocket", "/images/rocket.svg"),
-            new("Rainbow", "/images/rainbow.svg"),
-            new("Robot", "/images/robot.svg"),
+            new("Rabbit", "/images/rabbit.svg", "Zec"),
+            new("Rocket", "/images/rocket.svg", "Raketa"),
+            new("Rainbow", "/images/rainbow.svg", "Duga"),
+            new("Robot", "/images/robot.svg", "Robot"),
         ],
         ['S'] =
         [
-            new("Sun", "/images/sun.svg"),
-            new("Star", "/images/star.svg"),
-            new("Snake", "/images/snake.svg"),
-            new("Strawberry", "/images/strawberry.svg"),
+            new("Sun", "/images/sun.svg", "Sunce"),
+            new("Star", "/images/star.svg", "Zvezda"),
+            new("Snake", "/images/snake.svg", "Zmija"),
+            new("Strawberry", "/images/strawberry.svg", "Jagoda"),
         ],
         ['T'] =
         [
-            new("Tiger", "/images/tiger.svg"),
-            new("Tree", "/images/tree.svg"),
-            new("Train", "/images/train.svg"),
-            new("Turtle", "/images/turtle.svg"),
+            new("Tiger", "/images/tiger.svg", "Tigar"),
+            new("Tree", "/images/tree.svg", "Drvo"),
+            new("Train", "/images/train.svg", "Voz"),
+            new("Turtle", "/images/turtle.svg", "Kornjača"),
         ],
         ['U'] =
         [
-            new("Umbrella", "/images/umbrella.svg"),
-            new("Unicorn", "/images/unicorn.svg"),
-            new("Up", "/images/up.svg"),
-            new("UFO", "/images/ufo.svg"),
+            new("Umbrella", "/images/umbrella.svg", "Kišobran"),
+            new("Unicorn", "/images/unicorn.svg", "Jednorog"),
+            new("Up", "/images/up.svg", "Gore"),
+            new("UFO", "/images/ufo.svg", "NLO"),
         ],
         ['V'] =
         [
-            new("Violin", "/images/violin.svg"),
-            new("Volcano", "/images/volcano.svg"),
-            new("Van", "/images/van.svg"),
-            new("Vest", "/images/vest.svg"),
+            new("Violin", "/images/violin.svg", "Violina"),
+            new("Volcano", "/images/volcano.svg", "Vulkan"),
+            new("Van", "/images/van.svg", "Kombi"),
+            new("Vest", "/images/vest.svg", "Prsluk"),
         ],
         ['W'] =
         [
-            new("Whale", "/images/whale.svg"),
-            new("Watermelon", "/images/watermelon.svg"),
-            new("Watch", "/images/watch.svg"),
-            new("Wolf", "/images/wolf.svg"),
+            new("Whale", "/images/whale.svg", "Kit"),
+            new("Watermelon", "/images/watermelon.svg", "Lubenica"),
+            new("Watch", "/images/watch.svg", "Sat"),
+            new("Wolf", "/images/wolf.svg", "Vuk"),
         ],
         ['X'] =
         [
-            new("X-ray", "/images/x-ray.svg"),
-            new("Xylophone", "/images/xylophone.svg"),
+            new("X-ray", "/images/x-ray.svg", "Rendgen"),
+            new("Xylophone", "/images/xylophone.svg", "Ksilofon"),
         ],
         ['Y'] =
         [
-            new("Yo-yo", "/images/yo-yo.svg"),
-            new("Yarn", "/images/yarn.svg"),
-            new("Yacht", "/images/yacht.svg"),
+            new("Yo-yo", "/images/yo-yo.svg", "Jo-jo"),
+            new("Yarn", "/images/yarn.svg", "Vunica"),
+            new("Yacht", "/images/yacht.svg", "Jahta"),
         ],
         ['Z'] =
         [
-            new("Zebra", "/images/zebra.svg"),
-            new("Zero", "/images/zero.svg"),
-            new("Zombie", "/images/zombie.svg"),
+            new("Zebra", "/images/zebra.svg", "Zebra"),
+            new("Zero", "/images/zero.svg", "Nula"),
+            new("Zombie", "/images/zombie.svg", "Zombi"),
         ],
     };
 }

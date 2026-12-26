@@ -10,7 +10,7 @@ body {
 }
 h1 { margin: 0; font-size: 40px; }
 button { font: inherit; cursor: pointer; }
-#zvuk, #pusti {
+#zvuk {
     padding: 8px 20px;
     border: 0;
     border-radius: 20px;
@@ -47,34 +47,11 @@ table { margin: 16px auto; border-spacing: 10px; }
     cursor: pointer;
 }
 #slike img { display: block; width: 96px; height: 96px; margin: 0 auto 8px; }
-.prevod { font-size: 16px; color: #777; }
-
-nav { margin-bottom: 16px; }
-nav a { margin: 0 10px; color: #7b2cbf; font-weight: bold; }
-
-#kviz { max-width: 640px; margin: 16px auto; }
-#kviz button {
-    width: 64px;
-    height: 56px;
-    margin: 4px;
-    font-size: 28px;
-    font-weight: bold;
-    border: 3px solid #7b2cbf;
-    border-radius: 14px;
-    background: white;
-    color: #7b2cbf;
-}
-#kviz button:disabled { opacity: .3; cursor: default; }
-#kviz button.tacno { background: #2b8a3e; border-color: #2b8a3e; color: white; }
-#poruka { min-height: 32px; font-size: 24px; font-weight: bold; }
-
 footer { font-size: 12px; color: #777; }
 
 @media (max-width: 700px) {
     #slova button { width: 40px; height: 44px; font-size: 20px; }
     #slova, #slike { border-spacing: 4px; }
-    #slike td { width: 60px; font-size: 12px; padding: 4px; }
-    .prevod { font-size: 11px; }
-    #kviz button { width: 44px; height: 44px; margin: 2px; font-size: 20px; }
+    #slike td { width: 70px; font-size: 14px; padding: 4px; }
     #slike img { width: 48px; height: 48px; }
 }

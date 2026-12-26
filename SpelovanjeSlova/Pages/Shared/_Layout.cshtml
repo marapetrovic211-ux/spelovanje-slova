@@ -8,11 +8,6 @@
     <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
 </head>
 <body>
-    <nav>
-        <a asp-page="/Index">Slova</a>
-        <a asp-page="/Kviz">Kviz</a>
-    </nav>
-
     @RenderBody()
 
     <footer>
@@ -20,7 +15,7 @@
         Slike: <a href="https://github.com/jdecked/twemoji">Twemoji</a> (CC-BY 4.0).
     </footer>
 
-    <script src="~/js/izgovor.js" asp-append-version="true"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
     @await RenderSectionAsync("Scripts", required: false)
 </body>
 </html>
